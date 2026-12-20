@@ -1,0 +1,192 @@
+{
+  "topology_groups": [
+    {
+      "topology_key": "KernelNode:0,KernelNode:C2_1_1N64_1_1,KernelNode:C2_1_1N2_1_1,KernelNode:0",
+      "template": "graph_0_BCG0_t64_s0_UX_pc0.json",
+      "members": [
+        "graph_0_BCG0_t64_s0_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C2_1_1N16_4_1,KernelNode:0,KernelNode:C2_1_1N64_1_1,KernelNode:C2_1_1N2_1_1,KernelNode:0",
+      "template": "graph_1_BCG0_t64_s1_UX_pc0.json",
+      "members": [
+        "graph_1_BCG0_t64_s1_UX_pc0.json",
+        "graph_2_BCG0_t64_s2_UX_pc0.json",
+        "graph_4_BCG0_t64_s4_UX_pc0.json",
+        "graph_5_BCG0_t64_s5_UX_pc0.json",
+        "graph_6_BCG0_t64_s6_UX_pc0.json",
+        "graph_8_BCG0_t64_s8_UX_pc0.json",
+        "graph_9_BCG0_t64_s9_UX_pc0.json",
+        "graph_10_BCG0_t64_s10_UX_pc0.json",
+        "graph_12_BCG0_t64_s12_UX_pc0.json",
+        "graph_13_BCG0_t64_s13_UX_pc0.json",
+        "graph_14_BCG0_t64_s14_UX_pc0.json",
+        "graph_16_BCG0_t64_s16_UX_pc0.json",
+        "graph_17_BCG0_t64_s17_UX_pc0.json",
+        "graph_18_BCG0_t64_s18_UX_pc0.json",
+        "graph_20_BCG0_t64_s20_UX_pc0.json",
+        "graph_21_BCG0_t64_s21_UX_pc0.json",
+        "graph_22_BCG0_t64_s22_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C2_1_1N16_4_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0",
+      "template": "graph_3_BCG0_t64_s3_UX_pc0.json",
+      "members": [
+        "graph_3_BCG0_t64_s3_UX_pc0.json",
+        "graph_7_BCG0_t64_s7_UX_pc0.json",
+        "graph_11_BCG0_t64_s11_UX_pc0.json",
+        "graph_15_BCG0_t64_s15_UX_pc0.json",
+        "graph_19_BCG0_t64_s19_UX_pc0.json",
+        "graph_23_BCG0_t64_s23_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C2_1_1N16_4_1,KernelNode:0,MemcpyNode",
+      "template": "graph_24_BCG0_t64_s24_UX_pc0.json",
+      "members": [
+        "graph_24_BCG0_t64_s24_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C2_1_1N64_1_1,KernelNode:C1_1_1N2_1_1,KernelNode:0",
+      "template": "graph_25_BCG0_t32_s0_UX_pc0.json",
+      "members": [
+        "graph_25_BCG0_t32_s0_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C2_1_1N16_2_1,KernelNode:0,KernelNode:C2_1_1N64_1_1,KernelNode:C1_1_1N2_1_1,KernelNode:0",
+      "template": "graph_26_BCG0_t32_s1_UX_pc0.json",
+      "members": [
+        "graph_26_BCG0_t32_s1_UX_pc0.json",
+        "graph_27_BCG0_t32_s2_UX_pc0.json",
+        "graph_29_BCG0_t32_s4_UX_pc0.json",
+        "graph_30_BCG0_t32_s5_UX_pc0.json",
+        "graph_31_BCG0_t32_s6_UX_pc0.json",
+        "graph_33_BCG0_t32_s8_UX_pc0.json",
+        "graph_34_BCG0_t32_s9_UX_pc0.json",
+        "graph_35_BCG0_t32_s10_UX_pc0.json",
+        "graph_37_BCG0_t32_s12_UX_pc0.json",
+        "graph_38_BCG0_t32_s13_UX_pc0.json",
+        "graph_39_BCG0_t32_s14_UX_pc0.json",
+        "graph_41_BCG0_t32_s16_UX_pc0.json",
+        "graph_42_BCG0_t32_s17_UX_pc0.json",
+        "graph_43_BCG0_t32_s18_UX_pc0.json",
+        "graph_45_BCG0_t32_s20_UX_pc0.json",
+        "graph_46_BCG0_t32_s21_UX_pc0.json",
+        "graph_47_BCG0_t32_s22_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C2_1_1N16_2_1,KernelNode:0,KernelNode:C4_1_1N20_1_1,KernelNode:0",
+      "template": "graph_28_BCG0_t32_s3_UX_pc0.json",
+      "members": [
+        "graph_28_BCG0_t32_s3_UX_pc0.json",
+        "graph_32_BCG0_t32_s7_UX_pc0.json",
+        "graph_36_BCG0_t32_s11_UX_pc0.json",
+        "graph_40_BCG0_t32_s15_UX_pc0.json",
+        "graph_44_BCG0_t32_s19_UX_pc0.json",
+        "graph_48_BCG0_t32_s23_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C4_1_1N32_1_1,KernelNode:0,KernelNode:C2_1_1N16_2_1,KernelNode:0,MemcpyNode",
+      "template": "graph_49_BCG0_t32_s24_UX_pc0.json",
+      "members": [
+        "graph_49_BCG0_t32_s24_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:0,KernelNode:0",
+      "template": "graph_50_BCG0_t16_s0_UX_pc0.json",
+      "members": [
+        "graph_50_BCG0_t16_s0_UX_pc0.json",
+        "graph_75_BCG0_t8_s0_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0",
+      "template": "graph_51_BCG0_t16_s1_UX_pc0.json",
+      "members": [
+        "graph_51_BCG0_t16_s1_UX_pc0.json",
+        "graph_52_BCG0_t16_s2_UX_pc0.json",
+        "graph_53_BCG0_t16_s3_UX_pc0.json",
+        "graph_54_BCG0_t16_s4_UX_pc0.json",
+        "graph_55_BCG0_t16_s5_UX_pc0.json",
+        "graph_56_BCG0_t16_s6_UX_pc0.json",
+        "graph_57_BCG0_t16_s7_UX_pc0.json",
+        "graph_58_BCG0_t16_s8_UX_pc0.json",
+        "graph_59_BCG0_t16_s9_UX_pc0.json",
+        "graph_60_BCG0_t16_s10_UX_pc0.json",
+        "graph_61_BCG0_t16_s11_UX_pc0.json",
+        "graph_62_BCG0_t16_s12_UX_pc0.json",
+        "graph_63_BCG0_t16_s13_UX_pc0.json",
+        "graph_64_BCG0_t16_s14_UX_pc0.json",
+        "graph_65_BCG0_t16_s15_UX_pc0.json",
+        "graph_66_BCG0_t16_s16_UX_pc0.json",
+        "graph_67_BCG0_t16_s17_UX_pc0.json",
+        "graph_68_BCG0_t16_s18_UX_pc0.json",
+        "graph_69_BCG0_t16_s19_UX_pc0.json",
+        "graph_70_BCG0_t16_s20_UX_pc0.json",
+        "graph_71_BCG0_t16_s21_UX_pc0.json",
+        "graph_72_BCG0_t16_s22_UX_pc0.json",
+        "graph_73_BCG0_t16_s23_UX_pc0.json",
+        "graph_76_BCG0_t8_s1_UX_pc0.json",
+        "graph_77_BCG0_t8_s2_UX_pc0.json",
+        "graph_78_BCG0_t8_s3_UX_pc0.json",
+        "graph_79_BCG0_t8_s4_UX_pc0.json",
+        "graph_80_BCG0_t8_s5_UX_pc0.json",
+        "graph_81_BCG0_t8_s6_UX_pc0.json",
+        "graph_82_BCG0_t8_s7_UX_pc0.json",
+        "graph_83_BCG0_t8_s8_UX_pc0.json",
+        "graph_84_BCG0_t8_s9_UX_pc0.json",
+        "graph_85_BCG0_t8_s10_UX_pc0.json",
+        "graph_86_BCG0_t8_s11_UX_pc0.json",
+        "graph_87_BCG0_t8_s12_UX_pc0.json",
+        "graph_88_BCG0_t8_s13_UX_pc0.json",
+        "graph_89_BCG0_t8_s14_UX_pc0.json",
+        "graph_90_BCG0_t8_s15_UX_pc0.json",
+        "graph_91_BCG0_t8_s16_UX_pc0.json",
+        "graph_92_BCG0_t8_s17_UX_pc0.json",
+        "graph_93_BCG0_t8_s18_UX_pc0.json",
+        "graph_94_BCG0_t8_s19_UX_pc0.json",
+        "graph_95_BCG0_t8_s20_UX_pc0.json",
+        "graph_96_BCG0_t8_s21_UX_pc0.json",
+        "graph_97_BCG0_t8_s22_UX_pc0.json",
+        "graph_98_BCG0_t8_s23_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,MemcpyNode",
+      "template": "graph_74_BCG0_t16_s24_UX_pc0.json",
+      "members": [
+        "graph_74_BCG0_t16_s24_UX_pc0.json",
+        "graph_99_BCG0_t8_s24_UX_pc0.json"
+      ],
+      "partition": "breakable:0"
+    },
+    {
+      "topology_key": "EventRecordNode,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:0,KernelNode:C2_1_1N647_1_1,KernelNode:0",
+      "template": "graph_100_FULL_t8_r8_UX_pcN.json",
+      "members": [
+        "graph_100_FULL_t8_r8_UX_pcN.json",
+        "graph_101_FULL_t4_r4_UX_pcN.json",
+        "graph_102_FULL_t2_r2_UX_pcN.json",
+        "graph_103_FULL_t1_r1_UX_pcN.json"
+      ],
+      "partition": "decode"
+    }
+  ]
+}
